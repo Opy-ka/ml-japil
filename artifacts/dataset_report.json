@@ -1,0 +1,48 @@
+{
+  "raw_dataset_dir": "D:\\Nyoba Project\\japil\\samsung japil\\Dataset",
+  "split_dir": "D:\\Nyoba Project\\japil\\data\\splits",
+  "img_size": [
+    224,
+    224
+  ],
+  "total_images": 278,
+  "class_counts": {
+    "menghalangi_jalur": 72,
+    "parkir_sesuai": 143,
+    "parkir_tidak_sejajar": 63
+  },
+  "resolution_summary": {
+    "menghalangi_jalur": {
+      "3000x4000": 72
+    },
+    "parkir_sesuai": {
+      "1024x768": 143
+    },
+    "parkir_tidak_sejajar": {
+      "1024x768": 13,
+      "3000x4000": 50
+    }
+  },
+  "splits": {
+    "train": {
+      "menghalangi_jalur": 50,
+      "parkir_sesuai": 100,
+      "parkir_tidak_sejajar": 44
+    },
+    "val": {
+      "menghalangi_jalur": 11,
+      "parkir_sesuai": 21,
+      "parkir_tidak_sejajar": 10
+    },
+    "test": {
+      "menghalangi_jalur": 11,
+      "parkir_sesuai": 22,
+      "parkir_tidak_sejajar": 9
+    }
+  },
+  "corrupt_files": [],
+  "warnings": [
+    "Class imbalance terdeteksi (max=143, min=63). Training akan otomatis menerapkan class_weight.",
+    "Resolusi/orientasi gambar mentah berbeda antar kelas (mis. 1024x768 vs 3000x4000). Center-crop ke 224x224 telah diterapkan, namun disarankan menambah foto langsung dari ESP32-CAM untuk semua kelas agar model tidak bias terhadap sumber kamera."
+  ]
+}

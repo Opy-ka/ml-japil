@@ -1,0 +1,16 @@
+{
+  "class_names": [
+    "menghalangi_jalur",
+    "parkir_sesuai",
+    "parkir_tidak_sejajar"
+  ],
+  "display_labels": {
+    "parkir_sesuai": "Parkir Sesuai",
+    "parkir_tidak_sejajar": "Parkir Tidak Sejajar",
+    "menghalangi_jalur": "Menghalangi Jalur"
+  },
+  "img_size": [
+    224,
+    224
+  ]
+}

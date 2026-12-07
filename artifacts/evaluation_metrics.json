@@ -1,0 +1,61 @@
+{
+  "test_samples": 42,
+  "test_accuracy": 1.0,
+  "classification_report": {
+    "menghalangi_jalur": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 11.0
+    },
+    "parkir_sesuai": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 22.0
+    },
+    "parkir_tidak_sejajar": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 42.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 42.0
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "menghalangi_jalur",
+      "parkir_sesuai",
+      "parkir_tidak_sejajar"
+    ],
+    "matrix": [
+      [
+        11,
+        0,
+        0
+      ],
+      [
+        0,
+        22,
+        0
+      ],
+      [
+        0,
+        0,
+        9
+      ]
+    ]
+  }
+}
