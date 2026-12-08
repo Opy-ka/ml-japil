@@ -1,6 +1,10 @@
 # Smart Parking Alignment & Monitoring — ML Pipeline
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Opy-ka/ml-japil/blob/main/smart_parking_colab.ipynb)
+
 Modul Machine Learning untuk **Smart Parking Alignment & Monitoring System** (klasifikasi kondisi parkir sepeda motor berbasis gambar menggunakan **MobileNetV2 Transfer Learning**).
+
+> **Langsung coba tanpa install apa-apa:** Klik tombol **Open in Colab** di atas (atau buka [smart_parking_colab.ipynb](https://colab.research.google.com/github/Opy-ka/ml-japil/blob/main/smart_parking_colab.ipynb)) untuk melihat evaluasi model, menguji prediksi dengan upload gambar, atau melatih ulang model di Google Colab.
 
 ## Kategori Klasifikasi
 
